@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariam Hanafy | Data Analyst</title>
+    <meta name="description" content="Mariam Hanafy — Data Analyst & BI Developer. Power BI, SQL, Python and Excel projects turning raw data into decisions.">
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="scroll-progress"></div>
+
+    <header id="site-header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="Mariam Hanafy Logo">
+                </a>
+                <div class="nav-right">
+                    <ul class="nav-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#volunteering">Volunteering</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#certifications">Certifications</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+
+                    <button class="theme-toggle" id="theme-toggle" title="Toggles light & dark" aria-label="auto" aria-live="polite">
+                        <svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">
+                            <mask class="moon" id="moon-mask"><rect x="0" y="0" width="100%" height="100%" fill="white" /><circle cx="24" cy="10" r="6" fill="black" /></mask>
+                            <circle class="sun" cx="12" cy="12" r="6" mask="url(#moon-mask)" fill="currentColor" />
+                            <g class="sun-beams" stroke="currentColor"><line x1="12" y1="1" x2="12" y2="3" /><line x1="12" y1="21" x2="12" y2="23" /><line x1="4.22" y1="4.22" x2="5.64" y2="5.64" /><line x1="18.36" y1="18.36" x2="19.78" y2="19.78" /><line x1="1" y1="12" x2="3" y2="12" /><line x1="21" y1="12" x2="23" y2="12" /><line x1="4.22" y1="19.78" x2="5.64" y2="18.36" /><line x1="18.36" y1="5.64" x2="19.78" y2="4.22" /></g>
+                        </svg>
+                    </button>
+                    <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============================= HERO ============================= -->
+        <section id="hero">
+            <span class="hero-orb o1"></span>
+            <span class="hero-orb o2"></span>
+            <span class="hero-orb o3"></span>
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-eyebrow"><span class="dot"></span> Data Analyst · BI Developer</span>
+                    <div class="hero-photo-wrapper">
+                        <img src="my profile photo.png" alt="Mariam Hanafy" class="hero-photo">
+                    </div>
+                    <h1>Mariam Hanafy</h1>
+                    <div class="subtitle-wrapper">
+                        <h2 id="subtitle">Data Analyst</h2>
+                    </div>
+                    <p class="tagline">"Data tells the story, I help you read it."</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work <span class="arrow">→</span></a>
+                        <a href="https://drive.google.com/file/d/1ixuGTMuUSyiNwHGaddFv5WG_xXlTjDwF/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-secondary">Download CV</a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="mailto:mariamhanafy14@gmail.com" class="hero-social-link" title="Email Me" aria-label="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mariamhanafy" target="_blank" rel="noopener" class="hero-social-link" title="LinkedIn" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://github.com/MariamHanafy14" target="_blank" rel="noopener" class="hero-social-link" title="GitHub" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="#stats" class="scroll-cue" aria-label="Scroll down">
+                <span class="mouse"></span>
+                <span>Scroll</span>
+            </a>
+        </section>
+
+        <!-- ============================= STATS ============================= -->
+        <section id="stats">
+            <div class="container">
+                <div class="stats-band reveal">
+                    <div class="stat-item"><span class="stat-num">06</span><span class="stat-label">Data Projects</span></div>
+                    <div class="stat-item"><span class="stat-num">06</span><span class="stat-label">Certifications</span></div>
+                    <div class="stat-item"><span class="stat-num">3.23</span><span class="stat-label">GPA · 4.0 Scale</span></div>
+                    <div class="stat-item"><span class="stat-num">2026</span><span class="stat-label">Graduating · Cairo Univ.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= ABOUT ============================= -->
+        <section id="about">
+            <div class="container">
+                <div class="section-head left reveal">
+                    <span class="eyebrow">Get to know me</span>
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-layout">
+                    <div class="about-text reveal">
+                        <p>I've always been drawn to the stories hidden inside data — because behind every number, there's a decision waiting to be made. As a senior Computer Science student at Cairo University (FCAI), I've spent the past few years turning that curiosity into real skills: building dashboards in Power BI, writing SQL queries, and transforming raw, messy data into insights that actually matter.</p>
+                        <p>I've had the chance to apply this in a real work environment at Almia Chem, where I analyzed ERP data, tracked sales performance, and built reports that supported day-to-day business decisions. Beyond the technical side, I genuinely enjoy sharing knowledge — which is why I've worked as a Data Analysis Instructor at Flashat, and currently lead the Data Analysis Committee at Star Union, mentoring members and driving data projects within the organization.</p>
+                        <p>I'm always looking for opportunities to grow, take on new challenges, and work on projects where data can solve real problems and drive smarter decisions.</p>
+                    </div>
+                    <aside class="about-aside reveal">
+                        <h3>At a Glance</h3>
+                        <div class="fact-row">
+                            <span class="fact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                            <span><span class="fact-label">Based in</span><span class="fact-value">Cairo, Egypt</span></span>
+                        </div>
+                        <div class="fact-row">
+                            <span class="fact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>
+                            <span><span class="fact-label">Focus</span><span class="fact-value">Data Analysis & Business Intelligence</span></span>
+                        </div>
+                        <div class="fact-row">
+                            <span class="fact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span>
+                            <span><span class="fact-label">Studying</span><span class="fact-value">Computer Science — Cairo University (FCAI)</span></span>
+                        </div>
+                        <div class="fact-row">
+                            <span class="fact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
+                            <span><span class="fact-label">Currently</span><span class="fact-value">Data Analyst @ Reef Group</span></span>
+                        </div>
+                        <span class="about-available"><span class="live"></span> Open to new opportunities</span>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================= WORK EXPERIENCE ========================= -->
+        <section id="experience">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Where I've worked</span>
+                    <h2>Work Experience</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Data Analyst</h3>
+                                    <p class="timeline-company">Reef Group (Cosmetics) &nbsp;·&nbsp; Remote · Part-time</p>
+                                </div>
+                                <span class="timeline-date">Mar 2026 – Present</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Rewired two Sales Reports to connect them to a new semantic model, ensuring correct data relationships and reporting logic.</li>
+                                <li>Reviewed and validated approximately 36 report pages to ensure consistency across KPIs, measures, and calculations.</li>
+                                <li>Performed data validation and quality checks to ensure reliability and accuracy of reporting outputs.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span>Power BI</span><span>Microsoft Fabric</span><span>Semantic Model</span><span>Data Validation</span><span>Sales Reporting</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Data Analyst</h3>
+                                    <p class="timeline-company">Almia Chem &nbsp;·&nbsp; Full-time</p>
+                                </div>
+                                <span class="timeline-date">Oct 2025 – Feb 2026</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Analyzed data from the company's ERP system to support reporting and generate actionable business insights.</li>
+                                <li>Prepared daily, weekly, and monthly reports using Excel and Power BI to track KPIs and sales trends.</li>
+                                <li>Analyzed sales data and monitored sales representatives' performance against targets.</li>
+                                <li>Tracked company expenses, purchases, and returns to ensure data accuracy and consistency.</li>
+                                <li>Supported data-driven decision-making through interactive dashboards and clear visual analysis.</li>
+                            </ul>
+                            <div class="timeline-tags">
+                                <span>Power BI</span><span>Excel</span><span>ERP</span><span>Sales Analysis</span><span>Reporting</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= PROJECTS ============================= -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Selected work</span>
+                    <h2>Projects</h2>
+                    <p class="section-sub">Each project is a full case study — click any card to explore the goal, the build, the insights, and the recommendations.</p>
+                </div>
+                <div class="projects-grid">
+
+                    <a href="project-medical.html" class="project-card reveal">
+                        <div class="project-media">
+                            <span class="project-cat">Power BI · Dashboard</span>
+                            <img src="medical-sales-1.png" alt="Medical Sales Performance Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>Medical Sales Performance Dashboard</h3>
+                            <p>A dynamic dashboard to track sales performance and target achievement, featuring a Galaxy Schema data model.</p>
+                            <div class="project-tools"><span>Power BI</span><span>Excel</span><span>DAX</span></div>
+                            <span class="project-cta">View Case Study <span class="arrow">→</span></span>
+                        </div>
+                    </a>
+
+                    <a href="project-adventure-works.html" class="project-card reveal">
+                        <div class="project-media">
+                            <span class="project-cat">Power BI · SQL</span>
+                            <img src="adventure-works-1.png" alt="Adventure Works Sales Analysis">
+                        </div>
+                        <div class="project-info">
+                            <h3>Adventure Works | Internet Sales Analysis</h3>
+                            <p>A multi-page dashboard analyzing two years of sales data against budgets, identifying market trends, and informing business strategy.</p>
+                            <div class="project-tools"><span>Power BI</span><span>SQL</span><span>Excel</span></div>
+                            <span class="project-cta">View Case Study <span class="arrow">→</span></span>
+                        </div>
+                    </a>
+
+                    <a href="project-hr.html" class="project-card reveal">
+                        <div class="project-media">
+                            <span class="project-cat">Power BI · HR Analytics</span>
+                            <img src="hr-dashboard-1.png" alt="HR Analysis Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>HR Analysis Dashboard</h3>
+                            <p>An interactive dashboard analyzing workforce data to understand demographics, identify attrition trends, and support retention strategies.</p>
+                            <div class="project-tools"><span>Power BI</span><span>DAX</span></div>
+                            <span class="project-cta">View Case Study <span class="arrow">→</span></span>
+                        </div>
+                    </a>
+
+                    <a href="project-sales-excel.html" class="project-card reveal">
+                        <div class="project-media">
+                            <span class="project-cat">Excel · Dashboard</span>
+                            <img src="sales-excel-dashboard.png" alt="Sales Analysis Dashboard in Excel">
+                        </div>
+                        <div class="project-info">
+                            <h3>Sales Analysis Dashboard (Excel)</h3>
+                            <p>An interactive dashboard built entirely in Excel to analyze over 256M in revenue, identifying sales trends, top products, and high-performing outlets.</p>
+                            <div class="project-tools"><span>Excel</span><span>Pivot Tables</span></div>
+                            <span class="project-cta">View Case Study <span class="arrow">→</span></span>
+                        </div>
+                    </a>
+
+                    <a href="project-udemy.html" class="project-card reveal">
+                        <div class="project-media">
+                            <span class="project-cat">Power BI · EdTech</span>
+                            <img src="udemy-dashboard.png" alt="Udemy Courses Analysis">
+                        </div>
+                        <div class="project-info">
+                            <h3>Udemy Courses Performance Analysis</h3>
+                            <p>An interactive dashboard analyzing Udemy's course data to provide insights on revenue, student engagement, and performance optimization for creators and managers.</p>
+                            <div class="project-tools"><span>Power BI</span><span>Excel</span></div>
+                            <span class="project-cta">View Case Study <span class="arrow">→</span></span>
+                        </div>
+                    </a>
+
+                    <a href="project-callsentier.html" class="project-card reveal">
+                        <div class="project-media">
+                            <span class="project-cat">Automation · AI</span>
+                            <img src="CallSentier Dashboard.jpeg" alt="CallSentier Dashboard">
+                        </div>
+                        <div class="project-info">
+                            <h3>CallSentier Analysis & Automation</h3>
+                            <p>A smart customer support solution that combines real-time translation, sentiment analysis, workflow automation, and interactive dashboard reporting to monitor customer interactions and agent performance.</p>
+                            <div class="project-tools"><span>n8n</span><span>AWS</span><span>Airtable</span><span>Excel</span></div>
+                            <span class="project-cta">View Case Study <span class="arrow">→</span></span>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= EDUCATION ============================= -->
+        <section id="education">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Academic background</span>
+                    <h2>Education</h2>
+                </div>
+                <div class="education-card reveal">
+                    <div class="edu-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                    </div>
+                    <div class="edu-body">
+                        <div class="edu-header">
+                            <div>
+                                <h3 class="edu-university">Cairo University</h3>
+                                <p class="edu-faculty">Faculty of Computers & Artificial Intelligence</p>
+                                <p class="edu-major">Major: Decision Support & Operations Research</p>
+                            </div>
+                            <span class="edu-date">Oct 2022 – Jul 2026</span>
+                        </div>
+                        <div class="edu-details">
+                            <div class="edu-badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                                GPA: 3.23 / 4.0
+                            </div>
+                            <div class="edu-activity">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                Head of Data Analysis Committee — Star Union
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= VOLUNTEERING ============================= -->
+        <section id="volunteering">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Giving back</span>
+                    <h2>Volunteering</h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Head of Data Analysis Committee</h3>
+                                    <p class="timeline-company">Star Union &nbsp;·&nbsp; Education</p>
+                                </div>
+                                <span class="timeline-date">Nov 2025 – Present</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Leading the Data Analysis Committee, setting the direction for projects and learning initiatives.</li>
+                                <li>Mentoring members and guiding them through hands-on data analysis projects to build practical skills.</li>
+                                <li>Analyzing Star Union's internal data to generate insights that support better organizational decisions.</li>
+                            </ul>
+                            <div class="timeline-tags"><span>Leadership</span><span>Mentoring</span><span>Data Analysis</span></div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-role">Academic Member – Data Analysis Instructor</h3>
+                                    <p class="timeline-company">Flashat &nbsp;·&nbsp; Education</p>
+                                </div>
+                                <span class="timeline-date">Oct 2025 – Dec 2025</span>
+                            </div>
+                            <ul class="timeline-bullets">
+                                <li>Conducted online sessions teaching Data Analysis using Excel to students from various backgrounds.</li>
+                                <li>Covered the main stages of data analysis: data cleaning, exploratory analysis, and visualization.</li>
+                                <li>Provided hands-on explanations of Pivot Tables, basic DAX, ETL concepts, data modeling, and dashboard creation.</li>
+                            </ul>
+                            <div class="timeline-tags"><span>Teaching</span><span>Excel</span><span>DAX</span><span>Data Modeling</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= SKILLS ============================= -->
+        <section id="skills">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">What I bring</span>
+                    <h2>My Skills</h2>
+                </div>
+                <div class="skills-wrapper">
+                    <div class="skills-category reveal">
+                        <h3><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg> Technical Skills</h3>
+                        <ul>
+                            <li>Data Analysis & Business Intelligence (BI)</li>
+                            <li>Data Visualization (Power BI)</li>
+                            <li>SQL & Database Design</li>
+                            <li>Python (Pandas)</li>
+                            <li>Advanced Excel (Power Query, DAX)</li>
+                            <li>Data Modeling (Star & Galaxy Schema)</li>
+                            <li>ETL Processes & Data Cleaning</li>
+                        </ul>
+                    </div>
+                    <div class="skills-category reveal">
+                        <h3><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg> Soft Skills</h3>
+                        <ul>
+                            <li>Analytical Thinking</li>
+                            <li>Problem-Solving</li>
+                            <li>Communication</li>
+                            <li>Teamwork</li>
+                            <li>Attention to Detail</li>
+                            <li>Storytelling with Data</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= TOOLS ============================= -->
+        <section id="tools">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">My toolkit</span>
+                    <h2>Tools & Technologies</h2>
+                </div>
+                <div class="tools-grid">
+                    <div class="tool-card reveal"><img src="tool-powerbi.png" alt="Power BI"><span>Power BI</span></div>
+                    <div class="tool-card reveal"><img src="tool-sql.png" alt="SQL"><span>SQL</span></div>
+                    <div class="tool-card reveal"><img src="tool-python.png" alt="Python"><span>Python</span></div>
+                    <div class="tool-card reveal"><img src="tool-excel.png" alt="Excel"><span>Excel</span></div>
+                    <div class="tool-card reveal"><img src="tool-n8n.png" alt="n8n"><span>n8n</span></div>
+                    <div class="tool-card reveal"><img src="microsoft fabric.png" alt="Microsoft Fabric"><span>Fabric</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= CERTIFICATIONS ============================= -->
+        <section id="certifications">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Credentials</span>
+                    <h2>Certifications</h2>
+                    <p class="section-sub">Tap any certificate to view it full-size.</p>
+                </div>
+                <div class="certifications-grid">
+                    <div class="cert-card reveal" id="cert-1" data-image="cert-1.png">
+                        <img src="cert-1.png" alt="Associate Data Analyst in SQL certificate" class="cert-thumbnail">
+                        <div class="cert-text"><p>Associate Data Analyst in SQL</p><span>DataCamp</span></div>
+                        <span class="cert-view"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+                    </div>
+                    <div class="cert-card reveal" id="cert-2" data-image="cert-2.png">
+                        <img src="cert-2.png" alt="The Data Analyst Diploma certificate" class="cert-thumbnail">
+                        <div class="cert-text"><p>The Data Analyst Diploma</p><span>Dataskool</span></div>
+                        <span class="cert-view"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+                    </div>
+                    <div class="cert-card reveal" id="cert-3" data-image="cert-3.png">
+                        <img src="cert-3.png" alt="Database Fundamentals certificate" class="cert-thumbnail">
+                        <div class="cert-text"><p>Database Fundamentals</p><span>Mahara-Tech</span></div>
+                        <span class="cert-view"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+                    </div>
+                    <div class="cert-card reveal" id="cert-4" data-image="cert-4.png">
+                        <img src="cert-4.png" alt="SQL Fundamentals certificate" class="cert-thumbnail">
+                        <div class="cert-text"><p>SQL Fundamentals</p><span>DataCamp</span></div>
+                        <span class="cert-view"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+                    </div>
+                    <div class="cert-card reveal" id="cert-5" data-image="cert-5.png">
+                        <img src="cert-5.png" alt="SQL (Intermediate) certificate" class="cert-thumbnail">
+                        <div class="cert-text"><p>SQL (Intermediate)</p><span>HackerRank</span></div>
+                        <span class="cert-view"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+                    </div>
+                    <div class="cert-card reveal" data-image="AI Agents BootCamp.png">
+                        <img src="AI Agents BootCamp.png" alt="AI Agents BootCamp certificate" class="cert-thumbnail">
+                        <div class="cert-text"><p>AI Agents BootCamp</p><span>Cairo University</span></div>
+                        <span class="cert-view"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================= CONTACT ============================= -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Let's connect</span>
+                    <h2>Get In Touch</h2>
+                    <p class="section-sub">I'm currently seeking new opportunities and am excited to connect. Whether you have a question, a project idea, or just want to say hello — feel free to reach out!</p>
+                </div>
+                <div class="contact-links reveal">
+                    <a href="mailto:mariamhanafy14@gmail.com" class="contact-card">
+                        <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
+                        <div class="contact-info"><span class="contact-label">Email</span><span class="contact-value">mariamhanafy14@gmail.com</span></div>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mariamhanafy" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+                        <div class="contact-info"><span class="contact-label">LinkedIn</span><span class="contact-value">linkedin.com/in/mariamhanafy</span></div>
+                    </a>
+                    <a href="https://github.com/MariamHanafy14" target="_blank" rel="noopener" class="contact-card">
+                        <div class="contact-icon"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></div>
+                        <div class="contact-info"><span class="contact-label">GitHub</span><span class="contact-value">github.com/MariamHanafy14</span></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-inner">
+                <a href="index.html" class="footer-brand">
+                    <img src="logo.png" alt="Mariam Hanafy Logo">
+                    <span>Mariam Hanafy</span>
+                </a>
+                <div class="footer-socials">
+                    <a href="mailto:mariamhanafy14@gmail.com" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+                    <a href="https://www.linkedin.com/in/mariamhanafy" target="_blank" rel="noopener" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                    <a href="https://github.com/MariamHanafy14" target="_blank" rel="noopener" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a>
+                </div>
+            </div>
+            <p class="footer-copy">&copy; 2025 Mariam Hanafy. All Rights Reserved. · Designed & built with care.</p>
+        </div>
+    </footer>
+
+    <!-- Certificate modal -->
+    <div id="modal" class="modal">
+        <span class="close-button" id="close-modal">&times;</span>
+        <img class="modal-content" id="modal-image" alt="Certificate full view">
+    </div>
+
+    <button id="back-to-top" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
